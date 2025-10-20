@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart    # ← 画像アップロード対応
+pydantic            # ← 型バリデーション
+sqlalchemy          # ← DB ORM（将来拡張にも対応）
+requests            # ← 外部API利用したくなった時用（軽いので入れてOK）
