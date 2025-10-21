@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-# FastAPI の動作確認
+# FastAPI動作確認用
 
 app = FastAPI()
 
